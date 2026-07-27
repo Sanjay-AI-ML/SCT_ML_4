@@ -1,0 +1,26 @@
+# Data
+archive.zip
+data/raw/
+data/leapGestRecog/
+*.npz
+*.npy
+
+# Model artefacts
+outputs/models/*.keras
+outputs/models/*.h5
+outputs/models/*.joblib
+outputs/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
